@@ -1,4 +1,4 @@
-# Semana 03 – Programación Tradicional vs. Programación Orientada a Objetos
+# Tarea semana 3 – Programación Tradicional vs. Programación Orientada a Objetos
 
 **Asignatura:** Programación Orientada a Objetos
 **Estudiante:** Paola Lozano
